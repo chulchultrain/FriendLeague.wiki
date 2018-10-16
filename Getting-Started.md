@@ -13,3 +13,5 @@ Obtain a personal api key from developer.riotgames.com, and put the key within q
 # Specific Stats on a certain player example
 from the top-level directory, 
 `python -m entry.common_stats <summoner_name>`
+it will print a few aggregate statistics for a player on their solo queue games.
+
